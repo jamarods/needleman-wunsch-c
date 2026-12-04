@@ -1,0 +1,17 @@
+# Compiled executables
+/alinhamento
+/multiplos
+/eventos
+/validador_fb
+
+# Object files
+*.o
+*.out
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# IDE and editor files
+.vscode/
